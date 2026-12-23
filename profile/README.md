@@ -1,0 +1,2 @@
+<a href="https://apps.apple.com/kr/app/id6826442393"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/app-store.svg" alt="App Store"></a>
+<a href="https://play.google.com/store/apps/details?id=com.goldlog"><img height="50" src="https://raw.githubusercontent.com/zzikbu/zzikbu/81c389dee196d7b66946733354501ec2f0bca346/google-play.svg" alt="Google Play"></a>
